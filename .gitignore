@@ -1,0 +1,40 @@
+# Ignore virtual environment
+env/
+venv/
+ENV/
+.venv/
+
+# Ignore dataset folders
+data/
+Data/
+Data-Image/
+dataset/
+datasets/
+
+# Ignore model output / weights
+*.h5
+*.hdf5
+*.keras
+*.pb
+*.onnx
+saved_model/
+models/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# System / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
